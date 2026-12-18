@@ -1,0 +1,8 @@
+{
+  "name": "Portal Informasi Desa Sidokerto — Buduran, Sidoarjo",
+  "description": "Portal informasi resmi Pemerintah Desa Sidokerto, Kecamatan Buduran, Kabupaten Sidoarjo, Jawa Timur. Menyajikan statistik wilayah aktif, struktur pemerintahan desa, layanan informasi publik, serta panduan wisata religi Kompleks Makam Aulia Sono & jejak sejarah KH. Muhayyin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

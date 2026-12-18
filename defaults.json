@@ -1,0 +1,71 @@
+{
+  "neighborDesaCount": 7,
+  "neighborKelurahanCount": 1,
+  "population": {
+    "periodLabel": "Desember 2026",
+    "updateCycle": "Diperbarui setiap 3–5 bulan",
+    "maleCount": null,
+    "femaleCount": null,
+    "note": "Total jiwa dan KK mengikuti data wilayah desa. Rincian jenis kelamin dan jumlah jiwa per dusun dilengkapi pada pembaruan berikutnya oleh Pemerintah Desa."
+  },
+  "facilities": {
+    "dusun-sono": {
+      "sd": [
+        "SD Negeri Sidokerto, Jl. Ksatrian",
+        "SDI Tarbiyatul Ummah, Jl. Sono Indah Utara III, RT 04/RW 05"
+      ],
+      "tps": [
+        "TPST Desa Sidokerto, kawasan depan makam, dikelola melalui iuran RT/RW"
+      ],
+      "pasar": [
+        "Pasar Sono, pasar desa"
+      ],
+      "lainnya": [
+        "Balai Desa Sidokerto, Jl. Sono Indah No. 17",
+        "BUMDes Harapan Sejahtera",
+        "TK Dharma Wanita Persatuan Sidokerto, Jl. Sono Indah",
+        "TK Darussalam, Sono Indah",
+        "TK Tunas Cita, Jl. Sono Teratai",
+        "Masjid Jami' Nurul Islam, Jl. Sono Indah II, RW 04",
+        "Masjid Miftakhul Jannah, kompleks Makam Aulia Sono",
+        "Masjid Baitul Makmur, Perumahan Puri Teratai",
+        "Cagar Budaya Kompleks Makam Aulia Sono"
+      ]
+    },
+    "dusun-klanggri": {
+      "sd": [],
+      "tps": [
+        "Dilayani TPST Desa Sidokerto melalui iuran RT/RW"
+      ],
+      "pasar": [],
+      "lainnya": [
+        "Masjid Baitul Hidayah, Jl. Klanggri Raya 2, RT 02/RW 06"
+      ]
+    },
+    "dusun-tlogo": {
+      "sd": [],
+      "tps": [
+        "Dilayani TPST Desa Sidokerto melalui iuran RT/RW"
+      ],
+      "pasar": [],
+      "lainnya": []
+    }
+  },
+  "route": {
+    "id": "route-barat",
+    "origin": "Dari Mojokerto / Jombang (arah barat)",
+    "duration": "± 1 – 1,5 jam",
+    "distance": "± 45 – 80 km",
+    "steps": [
+      "Dari arah Jombang atau Mojokerto, menuju timur ke Surabaya–Sidoarjo melalui jalur tol Trans Jawa / Tol Surabaya–Mojokerto atau jalan arteri Krian–Sidoarjo.",
+      "Masuk Kabupaten Sidoarjo, lanjutkan ke arah utara menuju Jalan Raya Buduran (Jl. HR. Moch. Mangundiprojo).",
+      "Pastikan tujuan peta tertulis Desa Sidokerto, Kecamatan Buduran, Kabupaten Sidoarjo (bukan Sidokerto Mojowarno, Jombang).",
+      "Setelah melewati Museum Mpu Tantular / sebelum Jembatan Layang Buduran, belok ke arah barat masuk kawasan Jl. Kesatrian / Jl. Sono Indah, lalu ikuti papan penunjuk menuju Gerbang Makam Aulia Sono."
+    ]
+  },
+  "totalRt": 40,
+  "dusunRt": {
+    "dusun-sono": 21
+  },
+  "routeNote": "Museum Mpu Tantular"
+}
